@@ -30,7 +30,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .hero{margin:0 0 8px}.hero img{width:100%;border-radius:12px}
 .body p,.body li,.summary li,.faq p,.cpn p,.cpn small,.body figcaption,.card p,.feat p,.author p,.place li{text-wrap:pretty}
 h1,h2,h3,.card h3,.feat h2,.faq summary{text-wrap:balance}
-.body p br+br{display:none}
+
 .summary{background:var(--soft);border-radius:12px;padding:18px 22px;margin:24px 0}.summary b{display:block;margin-bottom:4px}.summary ul{margin:0;padding-left:1.2em}.summary li{margin:2px 0;font-size:16px}
 .toc{margin:0 0 28px;padding:14px 22px;border:1px solid var(--line);border-radius:12px;font-size:15px}.toc b{font-size:14px;color:var(--ink2)}.toc ol{margin:4px 0 0;padding-left:1.3em}.toc a{text-decoration:none}.toc a:hover{text-decoration:underline}
 .body h2,.post>section h2{font-size:23px;line-height:1.45;margin:52px 0 14px;scroll-margin-top:24px}
