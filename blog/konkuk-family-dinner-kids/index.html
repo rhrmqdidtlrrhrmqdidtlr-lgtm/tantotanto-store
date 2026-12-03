@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>건대 아이랑 갈만한 식당 | 웰컴키즈존 탄토탄토 (아기의자·맵지 않은 메뉴)</title>
 <meta name="description" content="건대에서 아이랑 가족 외식할 곳을 찾는다면 웰컴키즈존 탄토탄토. 아기의자가 있고, 맵지 않은 메뉴와 가족 4명 예산, 11시 50분 전 샐러드 증정 쿠폰을 정리했어요.">
@@ -150,10 +150,7 @@
 }
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-F6N2XKT0ZX"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-F6N2XKT0ZX');
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
-if(h.indexOf('tel:')===0)gtag('event','call_click',{link_url:h});
-else if(/catchtable|naver\.me|map\.naver|booking\.naver|place\.naver/.test(h))gtag('event','reservation_click',{link_url:h});},true);</script>
+<script src="/ga.js"></script>
 </head>
 <body>
 <header class="top"><a class="brand" href="/blog/"><img src="/icon-192.png" alt="" width="36" height="36"><span><b>탄토탄토 블로그</b><small>건대입구역 이탈리안 레스토랑</small></span></a><nav aria-label="주요 메뉴"><a href="/">홈페이지</a><a href="/menu/">메뉴</a><a href="/visit/">오시는 길</a></nav></header>

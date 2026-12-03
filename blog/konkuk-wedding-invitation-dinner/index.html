@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>건대 청첩장 모임 장소 추천 | 탄토탄토 와인 증정·인원·1인 예산</title>
 <meta name="description" content="건대 청첩장 모임 장소로 건대입구역 도보 5분 탄토탄토. 네이버 예약 후 청첩장을 보여주시면 스파클링 와인 한 병을 드려요. 최대 인원, 자리, 1인 약 28,800원대 메뉴 조합을 정리했어요.">
@@ -143,10 +143,7 @@
 }
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-F6N2XKT0ZX"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-F6N2XKT0ZX');
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
-if(h.indexOf('tel:')===0)gtag('event','call_click',{link_url:h});
-else if(/catchtable|naver\.me|map\.naver|booking\.naver|place\.naver/.test(h))gtag('event','reservation_click',{link_url:h});},true);</script>
+<script src="/ga.js"></script>
 </head>
 <body>
 <header class="top"><a class="brand" href="/blog/"><img src="/icon-192.png" alt="" width="36" height="36"><span><b>탄토탄토 블로그</b><small>건대입구역 이탈리안 레스토랑</small></span></a><nav aria-label="주요 메뉴"><a href="/">홈페이지</a><a href="/menu/">메뉴</a><a href="/visit/">오시는 길</a></nav></header>
