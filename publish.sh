@@ -9,9 +9,9 @@ cd "$W"
 
 # 1) 저장소 받기: main(공개 사이트) / src(빌드 소스)
 [ -d "$W/tantotanto-store/.git" ] || git clone -q "$REPO" "$W/tantotanto-store"
-git -C "$W/tantotanto-store" fetch -q origin
 git -C "$W/tantotanto-store" checkout -q main
-git -C "$W/tantotanto-store" reset -q --hard origin/main
+git -C "$W/tantotanto-store" fetch -q origin main
+git -C "$W/tantotanto-store" reset -q --hard FETCH_HEAD
 rm -rf "$W/tt-src-run" && git clone -q --branch src --single-branch "$REPO" "$W/tt-src-run"
 
 # 2) 빌드 환경 꾸리기
