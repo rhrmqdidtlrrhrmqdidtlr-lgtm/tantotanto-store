@@ -152,7 +152,7 @@ S={'hero':sec(r'  <section class="hero"'),'visit':sec(r'  <section class="band v
 rest=ld["@graph"][0]; faqld=ld["@graph"][2]
 PAGES={
  'home':dict(path='',secs=['hero','reserve','faq','english'],title="탄토탄토 | 건대 맛집, 건대입구역 이탈리안 파스타·스테이크",
-   desc=None,ogt="탄토탄토 | 건대입구역 비비드 이탈리안 레스토랑"),
+   desc=None,ogt="탄토탄토 | 건대 맛집, 건대입구역 비비드 이탈리안 레스토랑"),
  'menu':dict(path='menu/',secs=['menu'],title="탄토탄토 메뉴와 가격 | 건대 파스타·스테이크·와인",
    desc="건대입구역 이탈리안 레스토랑 탄토탄토의 전체 메뉴와 가격. 파스타 15종(오일·토마토·크림), 라이스, 스테이크, 사이드, 하이볼과 와인. 채끝스테이크 크림 19,800원, 하우스 스테이크 32,800원.",
    ogt="탄토탄토 메뉴와 가격"),

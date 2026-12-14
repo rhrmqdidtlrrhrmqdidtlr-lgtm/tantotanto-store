@@ -157,7 +157,7 @@ def cta():
             '<a class="btn ghost" href="tel:+82220392915">전화 02-2039-2915</a></div></aside>')
 
 INFO = ('<aside class="place" aria-labelledby="place-t"><div class="pl-head"><img src="/icon-192.png" alt="" width="48" height="48">'
-        '<div><b id="place-t">탄토탄토</b><span>이탈리안 · 서울 광진구 화양동</span></div></div>'
+        '<div><b id="place-t"><a href="/">탄토탄토</a></b><span>건대 맛집 · 이탈리안 · 서울 광진구 화양동</span></div></div>'
         '<ul><li><b>주소</b>서울 광진구 아차산로33길 49, 2층 (건대입구역 2번 출구 도보 5분)</li>'
         '<li><b>영업</b>매일 11:00~22:00 · 브레이크 평일 15:00~17:00, 주말 15:00~16:00</li>'
         '<li><b>라스트오더</b>평일 점심 14:30, 주말 점심 14:50, 저녁 20:50</li>'
@@ -167,7 +167,7 @@ INFO = ('<aside class="place" aria-labelledby="place-t"><div class="pl-head"><im
 
 AUTHOR = ('<aside class="author" aria-label="글쓴이"><img src="/icon-192.png" alt="" width="56" height="56"><div><b>탄토탄토</b>'
           '<p>건대입구역 2번 출구 근처 파스타·스테이크 이탈리안 레스토랑이에요. 이 블로그의 글은 매장에서 직접 확인한 메뉴, 가격, 영업 정보로 써요. 정보가 바뀌면 글도 함께 고쳐요.</p>'
-          '<p class="al"><a href="/">홈페이지</a><a href="/menu/">메뉴</a><a href="/visit/">오시는 길</a><a href="https://www.instagram.com/tantotanto_ku" target="_blank" rel="noopener">인스타그램</a></p></div></aside>')
+          '<p class="al"><a href="/">건대 맛집 탄토탄토 홈</a><a href="/menu/">메뉴</a><a href="/visit/">오시는 길</a><a href="https://www.instagram.com/tantotanto_ku" target="_blank" rel="noopener">인스타그램</a></p></div></aside>')
 BAR = (f'<nav class="bar" aria-label="빠른 예약"><a href="{CT}" target="_blank" rel="noopener">캐치테이블 예약</a>'
        f'<a href="{NV}" target="_blank" rel="noopener">네이버 예약</a><a href="tel:+82220392915">전화</a></nav>\n')
 
