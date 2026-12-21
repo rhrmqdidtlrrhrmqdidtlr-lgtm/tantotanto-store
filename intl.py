@@ -65,8 +65,8 @@ def won(p, lang):
 L = {
  'en': dict(
    htmllang='en', ogl='en_US',
-   title='TantoTanto | Italian Restaurant near Konkuk Univ. Station, Seoul (Pasta & Steak)',
-   desc='TantoTanto (탄토탄토) is an Italian pasta and steak restaurant a 5-minute walk from Exit 2 of Konkuk Univ. Station in Seoul. Open daily 11:00–22:00. Pasta from KRW 14,800, free corkage for wine.',
+   title='TantoTanto | Italian Restaurant, Konkuk Univ. Station, Seoul',
+   desc='TantoTanto (탄토탄토): Italian pasta & steak, 5 min from Exit 2 of Konkuk Univ. Station, Seoul. Open daily 11:00–22:00. Pasta from KRW 14,800. Free corkage for wine.',
    h1='TantoTanto', sub='Italian restaurant · 5 min from Konkuk Univ. Station, Seoul',
    lead='TantoTanto (탄토탄토) is a bright, casual Italian restaurant near Konkuk University Station in Gwangjin-gu, Seoul. We serve pasta, risotto and steak made for sharing, under orange lights with a long yellow sofa by the windows. Wine and sake are corkage-free.',
    book='Book a table', facts_t='Visit information', menu_t='Menu', sig_t='Signature dishes', full_t='Full menu',
